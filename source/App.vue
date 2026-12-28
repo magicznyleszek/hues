@@ -12,6 +12,7 @@
       <paste-box />
       <spaces-list />
       <current-color />
+      <color-library />
     </main>
   </div>
 </template>
@@ -21,12 +22,14 @@ import { defineComponent } from 'vue'
 import PasteBox from './display/PasteBox.vue'
 import SpacesList from './spaces/SpacesList.vue'
 import CurrentColor from './display/CurrentColor.vue'
+import ColorLibrary from './display/ColorLibrary.vue'
 export default defineComponent({
   name: 'App',
   components: {
     PasteBox,
     SpacesList,
     CurrentColor,
+    ColorLibrary,
   },
 })
 </script>
